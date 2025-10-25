@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286782452989",
+    "project_id": "proymetro-e74e3",
+    "storage_bucket": "proymetro-e74e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286782452989:android:661c9d64145460c32a3a94",
+        "android_client_info": {
+          "package_name": "com.proyfinal.appmetro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP0hmZwkbaLl1kZMpH0PBkKQCYKiMDZHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
